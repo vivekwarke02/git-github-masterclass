@@ -10,3 +10,5 @@ This project is created to learn Git and GitHub.
 - Collaborate using GitHub
 
 - This is the cloned one
+## Pricing
+Product price: 50000
