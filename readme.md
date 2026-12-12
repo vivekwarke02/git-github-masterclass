@@ -8,3 +8,5 @@ This project is created to learn Git and GitHub.
 - Learn version control
 - Practice Git commands
 - Collaborate using GitHub
+
+- This is the cloned one
